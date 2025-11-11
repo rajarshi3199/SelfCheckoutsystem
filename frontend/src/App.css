@@ -1,0 +1,94 @@
+/* Self Checkout System Styles */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bill-item-row {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Scanning input focus effect */
+.scan-input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+/* Bill table row hover effect */
+.bill-table-row:hover {
+  background-color: #f9f9f9;
+  transition: background-color 0.2s;
+}
+
+/* Total amount highlight */
+.total-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1976d2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Checkout button pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.checkout-button:not(:disabled):hover {
+  animation: pulse 2s infinite;
+}
+
+/* Receipt paper effect */
+.receipt-paper {
+  background: linear-gradient(to bottom, #fff 0%, #f9f9f9 100%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Item code badge */
+.item-code-badge {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Loading overlay */
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Success animation */
+@keyframes success {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.success-animation {
+  animation: success 0.5s ease-out;
+}
